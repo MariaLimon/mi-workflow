@@ -11,7 +11,7 @@ jobs:
         run: echo '¡Hola desde GitHub Actions!'
       - name: Instalar Python
         uses: actions/setup-python@v4
-        whit:
+        with:
           python-version: '3.x'
       - name: Ejecutar script Python
         run: python script.py
