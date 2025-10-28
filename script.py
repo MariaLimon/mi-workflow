@@ -1,0 +1,1 @@
+print("script Python en GitHub Actions")
